@@ -15,6 +15,7 @@
 import {Sheet, Pagination, PaginationText} from 'Sheet';
 
 const {SheetColumn, SheetAction, SheetSelect, SheetBatchAction} = Sheet;
+
 var SheetWrap = React.createClass({
     getInitialState(){
         return {
