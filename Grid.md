@@ -1,11 +1,3 @@
-# 准备
-```js
-import ReactGM from 'react-gm';
-import 'react-gm.css';
-```
-
-grid 组件需要引入样式
-
 # 表现
 <img width="1464" alt="grid" src="https://cloud.githubusercontent.com/assets/1010130/10868322/50cbd904-80c6-11e5-9a0a-154fe5240ac0.png">
 
