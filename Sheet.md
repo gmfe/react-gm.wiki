@@ -1,5 +1,20 @@
 取代Grid组件。更React风格化。给开发者更多控制，更多灵活。
 
+## 一个简单的demo
+
+```
+list: [{
+                id: 3,
+                name: '小明',
+                age: '10'
+            }, {
+                id: 4,
+                name: '小红',
+                age: '15',
+                _gm_select: true
+            }],
+```
+
 一共5个组件:
 - `Sheet` 表格组件。list对应表格数据，格式[Object,Object]。loading显示loading状态。
 - `SheetColumn` 声明表格的列信息，需要多个配合，顺序体现到表格从左右到。field对应数据的字段。name对应表头名。children为函数，参数是某条数据该列的值和索引，告诉组件如何渲染。
